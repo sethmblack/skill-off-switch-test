@@ -4,7 +4,7 @@ description: Evaluate whether an automated system would allow itself to be shut 
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4597
+  version: 1.0.4598
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - off-switch-test
